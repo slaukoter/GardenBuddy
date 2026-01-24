@@ -293,7 +293,7 @@ export default function BedsPage({ beds, setBeds, loadBeds }) {
 
                                   <input
                                     className="input"
-                                    placeholder="Date (YYYY-MM-DD) optional"
+                                    type="date"
                                     value={logDate}
                                     onChange={(e) => setLogDate(e.target.value)}
                                   />
